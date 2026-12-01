@@ -1,4 +1,372 @@
 {
+  "WLF00006026": {
+    "modified": "20261201",
+    "detail": {
+      "servId": "WLF00006026",
+      "servNm": "서울시 중소기업 워라밸 포인트제 서울형 출산휴가급여 지원",
+      "enfcBgngYmd": "20250401",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 여성가족실 저출생담당관",
+      "ctpvNm": "서울특별시",
+      "servDgst": "'서울시 중소기업 워라밸 포인트제'는 서울시 소재 중소기업이 아이 키우기 좋은 기업으로 성장할 수 있도록 \n서울시 소재 중소기업에 양육친화, 일·생활 균형 실적에 따라 인센티브를 지원하는 사업입니다.\n\n'서울형 출산휴가급여 지원'은 '서울시 중소기업 워라밸 포인트제' 참여기업에 제공되는 인센티브 중 하나로,\n서울시 중소기업 워라밸 포인트제 소속 출산휴가자의 출산휴가 마지막 30일에 대한 근로자 소득을 보전함으로써 \n출산휴가 기간에도 동일한 급여를 받을 수 있는 문화를 확산하고자 하는 사업입니다.",
+      "intrsThemaNmArray": "일자리, 서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "인터넷",
+      "sprtTrgtCn": "'서울시 중소기업 워라밸 포인트제' 참여 기업에서 근무하는 출산휴가자를 지원합니다.※ 고용노동부 ‘출산전후휴가 급여’ 지급 결정된 출산휴가자에 한함",
+      "slctCritCn": "■ 서울시 중소기업 워라밸 포인트제 참여기업 소속 출산휴가자■ 고용노동부 '출산전후휴가 급여' 지급 결정된 출산휴가자※ 서울시 중소기업 워라밸 포인트제에 대한 자세한 사항은 관련 누리집(https://www.pointseoul.or.kr/) 참조(서울시 소재 중소기업 신청 가능)",
+      "alwServCn": "'서울시 중소기업 워라밸 포인트제' 참여 기업에서 근무하는 출산휴가자를 지원합니다.- 출산전후휴가 90일 중 마지막 30일에 대한 통상임금에서 정부지원금을 제외한 출산휴가 급여 지원(최대 90만원)※ 고용노동부 ‘출산전후휴가 급여’ 지급 결정된 출산휴가자에 한함",
+      "aplyMtdCn": "■ ① 서울시 중소기업 워라밸 포인트제 홈페이지를(https://pointseoul.or.kr/) 통해 온라인 신청을 합니다.■ ② 서울시여성가족재단에서 기업에 방문하여 포인트를 산정하고, '서울시 워라밸 포인트 기업'으로 선정합니다.■ ③ '서울시 워라밸 포인트 기업' 소속 근로자가 출산휴가자를 갑니다.■ ④ 고용24 홈페이지 등을 통해 고용노동부 '출산전후휴가 급여'를 신청하고 결정통지서를 받습니다.■ ⑤ 다시 서울시 중소기업 워라밸 포인트제 홈페이지(https://pointseoul.or.kr/)에 접속해서 '서울형 출산휴가급여 지원'을 신청하면 됩니다.※ 자세한 신청방법, 단계별 신청서 및 구비서류는 서울시 중소기업 워라밸 포인트제 홈페이지(https://pointseoul.or.kr/)를 참조하시기 바랍니다.",
+      "lastModYmd": "20261201",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-3280-6360",
+          "wlfareInfoReldNm": "서울특별시 여성가족재단"
+        }
+      ],
+      "homepages": [
+        {
+          "wlfareInfoDtlCd": "020",
+          "wlfareInfoReldCn": "https://www.pointseoul.or.kr/",
+          "wlfareInfoReldNm": "서울특별시 여성가족재단"
+        }
+      ]
+    }
+  },
+  "WLF00005876": {
+    "modified": "20261201",
+    "detail": {
+      "servId": "WLF00005876",
+      "servNm": "여성장애인 가사도우미 사업",
+      "enfcBgngYmd": "20170102",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "충청북도 진천군 문화복지국 가족친화과",
+      "ctpvNm": "충청북도",
+      "sggNm": "진천군",
+      "servDgst": "여성장애인의 임신·출산·육아 및 가사활동 지원과 관련한 종합적인 서비스를 제공하여 여성장애인들의 일상생활을 지원하고 사회참여 확대",
+      "lifeNmArray": "청년, 중장년, 노년, 임신 · 출산",
+      "trgterIndvdlNmArray": "장애인",
+      "intrsThemaNmArray": "임신·출산",
+      "sprtCycNm": "주",
+      "srvPvsnNm": "프로그램/서비스(서비스)",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "장애인복지법 제32조에 의한 등록장애인임신, 출산 또는 영유아 자녀를 둔 여성장애인중증 및 고령의 독거 여성장애인",
+      "slctCritCn": "장애인복지법 제32조에 의한 등록장애인임신, 출산 또는 영유아 자녀를 둔 여성장애인중증 및 고령의 독거 여성장애인",
+      "alwServCn": "서비스(가사 출산, 양육 등 지원)",
+      "aplyMtdCn": "내방 및 전화문의",
+      "lastModYmd": "20261201",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "043-539-3943",
+          "wlfareInfoReldNm": "진천군청 가족친화과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00006646": {
+    "modified": "20261127",
+    "detail": {
+      "servId": "WLF00006646",
+      "servNm": "부산광역시 남구 장애인가정 출산 및 양육지원 사업",
+      "enfcBgngYmd": "20240701",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "부산광역시 남구 주민복지국 주민복지과",
+      "ctpvNm": "부산광역시",
+      "sggNm": "남구",
+      "servDgst": "부산광역시 남구에 거주하는 장애인가정의 안정적 출산과 양육환경을 조성하기 위함",
+      "lifeNmArray": "청년, 중장년",
+      "trgterIndvdlNmArray": "장애인",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "출산지원금-부가 등록장애인인 가정(출생일 기준 1년전부터 남구 거주)양육지원금-부 또는 모가 등록 장애인인 가정(신청일 기준 1년전부터 남구거주, 36개월 이하 영유아 양육)",
+      "slctCritCn": "◯ 출산지원금 : 출생아 출생일을 기준으로 1년 전부터 신청일 현재까지 계속하여 부산광역시 남구에 주민등록을 두고 거주하는 장애인 가정(보건복지부 여성장애인 출산비용지원사업과 중복지원 제외)◯ 양육지원금 : 36개월 이하 영유아를 양육하면서 신청일 기준으로 1년 전부터 계속하여 부산광역시 남구에 주민등록을 두고 거주하는 장애인 가정",
+      "alwServCn": "출산지원금 1회 1,000천원양육지원금 월 100천원, 최대 36개월 지급",
+      "aplyMtdCn": "주소지 동 행정복지센터 방문 신청",
+      "lastModYmd": "20261127",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "051 607 4336",
+          "wlfareInfoReldNm": "남구청 주민복지과 장애인복지팀"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00003379": {
+    "modified": "20261127",
+    "detail": {
+      "servId": "WLF00003379",
+      "servNm": "한부모가족 맞춤형 서비스 지원",
+      "enfcBgngYmd": "20210101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "인천광역시 계양구 주민복지국 여성보육과",
+      "ctpvNm": "인천광역시",
+      "sggNm": "계양구",
+      "servDgst": "한부모가족 가족기능 유지 및 건강하고 문화적인 생활을 영위할 수 있도록 지원",
+      "lifeNmArray": "아동, 청소년",
+      "trgterIndvdlNmArray": "한부모·조손",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급",
+      "sprtTrgtCn": "한부모가족지원법에 의한 지원대상자 중 기준중위소득 65% 이하인 한부모가족",
+      "slctCritCn": "한부모가족지원법에 따른 지원대상자 중 기준중위소득 65% 이하인 한부모가족 자녀 및 부모(국민기초생활보장법에 의한 생계급여 수급자 가구 제외)",
+      "alwServCn": "아동양육비, 교통비, 학용품비 지원",
+      "lastModYmd": "20261127",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "032-450-5127",
+          "wlfareInfoReldNm": "계양구청 여성보육과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00003084": {
+    "modified": "20261127",
+    "detail": {
+      "servId": "WLF00003084",
+      "servNm": "한부모가족복지시설 퇴소자 자립정착금",
+      "enfcBgngYmd": "20210101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경상남도 통영시 문화복지국 여성가족과",
+      "ctpvNm": "경상남도",
+      "sggNm": "통영시",
+      "servDgst": "한부모가족의 생활 안정 및 자립기반 조성과 복지 증진",
+      "lifeNmArray": "아동, 중장년",
+      "trgterIndvdlNmArray": "한부모·조손",
+      "intrsThemaNmArray": "보호·돌봄, 서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "한부모가족복지시설(신애원, 엄마와아기)에서 2년 이상 거주 후 퇴소가구(가구당 5,000천원 지원)",
+      "slctCritCn": "기준 중위소득 100% 및 한부모가족복지시설 2년이상 거주",
+      "alwServCn": "퇴소 세대당 5백만원 1회 지원",
+      "aplyMtdCn": "한부모가족복지시설 퇴소전 시설 및 시청 여성가족과 신청",
+      "lastModYmd": "20261127",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "055-650-4613",
+          "wlfareInfoReldNm": "통영시청 여성가족과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00005719": {
+    "modified": "20261126",
+    "detail": {
+      "servId": "WLF00005719",
+      "servNm": "산후조리비 지원",
+      "enfcBgngYmd": "20240601",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경상북도 칠곡군 보건소 건강증진과",
+      "ctpvNm": "경상북도",
+      "sggNm": "칠곡군",
+      "servDgst": "출산가정의 산모들에게 산후조리비를 지원, 경제적 부담을 경감하고 출산장려 분위기 조성으로 저출생 극복 및 인구증가에 기여",
+      "lifeNmArray": "영유아",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "관내 출생신고를 하고 신생아의 출생일을 기준으로 부모가 관내에 3개월 전부터 주민등록을 두고 거주하는 출산가정",
+      "slctCritCn": "관내 출생신고를 하고 신생아의 출생일을 기준으로 부모가 관내에 3개월 전부터 주민등록을 두고 거주하는 출산가정",
+      "alwServCn": "출산 후 6개월 이내 청구",
+      "aplyMtdCn": "사후 청구.신청서류(산후조리 관련 영수증,부모와 출생아의 주민등록등본,산모 명의 통장 사본,신분증) 구비하여 보건소 및 보건지소 방문 신청",
+      "lastModYmd": "20261126",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "054-973-4000",
+          "wlfareInfoReldNm": "칠곡군보건소"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00006818": {
+    "modified": "20261125",
+    "detail": {
+      "servId": "WLF00006818",
+      "servNm": "울산 자영업자 아이와 함께 행복업",
+      "enfcBgngYmd": "20260101",
+      "enfcEndYmd": "20261231",
+      "bizChrDeptNm": "울산광역시 기업투자국 기업지원과",
+      "ctpvNm": "울산광역시",
+      "servDgst": "소상공인의 출산‧육아로 인한 인력 공백을 최소화하여 사업체의 경영 유지 및 일‧가정 양립 지원",
+      "lifeNmArray": "청년",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "인터넷",
+      "sprtTrgtCn": "①「소상공인기본법」제2조에 따른 소상공인 ② 거주지 및 사업장 주소지가 모두 울산광역시이며, 지원기간 중 이를 유지할 것 ③ 사업신청일 기준 2024년 1월 1일 이후 출생 자녀가 있을 것 ④ 사업자등록증명원 상 개업일로부터 6개월 이상 영업중인 업체 ⑤ 2025년도 매출액이 12백만원 이상 6억원 이하일 것",
+      "slctCritCn": "신청 요건과 지원 요건을 충족한 소상공인 중 우선순위(연매출, 취약계층 등) 가점 적용",
+      "alwServCn": "만2세 미만 자녀 양육 소상공인의 출산육아로 인한 대체인력 인건비 최대 6백만원 지원(1백만원×6개월)",
+      "aplyMtdCn": "소상공인24 신청",
+      "lastModYmd": "20261125",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "052-283-7195",
+          "wlfareInfoReldNm": "울산경제일자리진흥원"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00005632": {
+    "modified": "20261125",
+    "detail": {
+      "servId": "WLF00005632",
+      "servNm": "야간·휴일 시간제보육 어린이집 운영",
+      "enfcBgngYmd": "20240801",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "충청북도 보건복지국 복지정책과",
+      "ctpvNm": "충청북도",
+      "servDgst": "○ 병원 이용, 취업준비, 맞벌이 등에 따른 개별 보육수요에 대응하기 위해 야간 또는 휴일에 시간단위 보육서비스를 제공하여 양육부담 경감",
+      "lifeNmArray": "영유아",
+      "sprtCycNm": "수시",
+      "srvPvsnNm": "기타",
+      "aplyMtdNm": "방문, 전화",
+      "sprtTrgtCn": "- 지원대상 : 도내 거주 12개월 ~ 6세 취학 전 아동,     - 지원내용 : 이용아동 보육료, 야간·휴일 시간제보육 제공기관 인건비 및 운영비",
+      "slctCritCn": "도내 거주 12개월 ~ 6세 취학 전 아동",
+      "alwServCn": "야간 휴일 시간제보육 어린이집 이용아동 보육료 등 지원",
+      "aplyMtdCn": "○ (이용절차) 제공기관 전화예약 → 서비스 이용 → 이용료 결제(현금 또는 계좌이체)",
+      "lastModYmd": "20261125",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "043-220-3054",
+          "wlfareInfoReldNm": "충청북도 복지정책과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00002815": {
+    "modified": "20261125",
+    "detail": {
+      "servId": "WLF00002815",
+      "servNm": "보육료 차액지원",
+      "enfcBgngYmd": "20020301",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 여성가족정책실 영유아담당관",
+      "ctpvNm": "서울특별시",
+      "servDgst": "정부미지원시설인 민간·가정어린이집을 이용하고 있는 3~5세 아동에 대한 보육료 차액 지원을 통해 보호자의 육아 부담 해소와 건전한 양육 분위기를 조성",
+      "lifeNmArray": "영유아",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "기타",
+      "sprtTrgtCn": "정부미지원시설인 민간·가정어린이집을 이용하고 있는 3~5세 아동(서울시 소재 어린이집을 이용하는 경우)",
+      "slctCritCn": "서울시 소재, 정부미지원 어린이집을 이용하는  3~5세 유아",
+      "alwServCn": "연령별 서울시 보육료 수납한도액과 정부지원 보육료의 차액만큼 차액보육료 지원",
+      "lastModYmd": "20261125",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-120",
+          "wlfareInfoReldNm": "서울다산콜"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00006555": {
+    "modified": "20261124",
+    "detail": {
+      "servId": "WLF00006555",
+      "servNm": "민간가정어린이집 차액보육료 지원",
+      "enfcBgngYmd": "20120801",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "세종특별자치시 보건복지국 인구여성가족과",
+      "ctpvNm": "세종특별자치시",
+      "servDgst": "정부 미지원 어린이집(민간, 가정)에 재원 중인 3~5세 영유아의 실질적인 무상보육을 위해 누리과정 차액보육료 지원",
+      "lifeNmArray": "영유아",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "전자바우처(바우처)",
+      "aplyMtdNm": "방문, 인터넷",
+      "sprtTrgtCn": "만 3~5세 민간, 가정 어린이집에 재원 중인 영유아",
+      "slctCritCn": "세종시 민간 가정어린이집에 재원 중인 만3~5세 영유아의 차액보육료 지원",
+      "alwServCn": "3~5세 민간가정어린이집 누리과정 차액보육료 지원",
+      "aplyMtdCn": "관내 어린이집 이용 시 보육료 자격 변경 신청으로 차액보육료 지원 자격 취득",
+      "lastModYmd": "20261124",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "044-300-3734",
+          "wlfareInfoReldNm": "세종특별자치시 보건복지국 인구여성가족과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00003369": {
+    "modified": "20261124",
+    "detail": {
+      "servId": "WLF00003369",
+      "servNm": "어린이집 원아복 구입비 지원",
+      "enfcBgngYmd": "20190101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경상남도 함안군 복지환경국 주민복지과",
+      "ctpvNm": "경상남도",
+      "sggNm": "함안군",
+      "servDgst": "보육 공공성 기반(사회적 책임) 강화 및 함께 키우는 행복한 보육 환경조성을 위하여 관내 어린이집 재원 아동에게 원아복을 지원",
+      "lifeNmArray": "영유아",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "매년초 3. 1. ~ 3. 31. 기준으로 관내 어린이집에 재원중인 아동   * 관내·관외자 포함",
+      "slctCritCn": "매년초 3. 1. ~ 3. 31. 기준으로 관내 어린이집에 재원중인 아동",
+      "alwServCn": "-지원금액 : 아동 1인당 5만원 이내(1회 지급)",
+      "aplyMtdCn": "- 신청기간 : 매년 3. 11. ~ 3. 31.     ※ 4월 1일부터 입소하는 아동은 지원 불가- 신청방법 : 학부모가 원아복구입비 지원신청서 및 구비서류 제출                  ※ 재원 중인 어린이집에 학부모가 직접 신청",
+      "lastModYmd": "20261124",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "055-580-2351",
+          "wlfareInfoReldNm": "함안군 주민복지과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00006806": {
+    "modified": "20261120",
+    "detail": {
+      "servId": "WLF00006806",
+      "servNm": "보은군 속리산 유아숲체험원 운영·관리 조례 제정",
+      "enfcBgngYmd": "20260701",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "충청북도 보은군 속리산휴양사업소",
+      "ctpvNm": "충청북도",
+      "sggNm": "보은군",
+      "servDgst": "유아숲체험원 조성 및 운영으로 산림 교육 서비스를 제공하여 영유아의 산림교육에 대한 수요를 충족하기 위함",
+      "lifeNmArray": "영유아",
+      "sprtCycNm": "수시",
+      "srvPvsnNm": "기타",
+      "aplyMtdNm": "방문, 전화, E-mail, 팩스",
+      "sprtTrgtCn": "「유아교육법」 제2조제1호에 따른 어린이",
+      "slctCritCn": "전국의 「유아교육법」 제2조제1호에 따른 어린이",
+      "alwServCn": "유아숲지도사를 통한 유아숲 교육 서비스 제공",
+      "aplyMtdCn": "지정 서비스 제공기관(보은군 속리산휴양사업소)에서 서비스를 제공합니다.",
+      "lastModYmd": "20261120",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "043-540-3803",
+          "wlfareInfoReldNm": "보은군 복지정책과 복지정책팀"
+        }
+      ],
+      "homepages": []
+    }
+  },
   "WLF00004802": {
     "modified": "20261105",
     "detail": {
@@ -333,6 +701,37 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "031-760-2384",
           "wlfareInfoReldNm": "광주시보건소 오포건강생활지원센터"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00005646": {
+    "modified": "20261002",
+    "detail": {
+      "servId": "WLF00005646",
+      "servNm": "서대문구 다자녀가족 입학축하상품권 지원사업",
+      "enfcBgngYmd": "20100101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 서대문구 복지문화체육국 가족정책과",
+      "ctpvNm": "서울특별시",
+      "sggNm": "서대문구",
+      "servDgst": "둘째아 이상 다자녀가정이 초등학교 입학 시 입학축하상품권을 지급하여 경제적 부담을 덜고 양육친화적인 환경을 조성하고자 하는 사업입니다.",
+      "lifeNmArray": "아동",
+      "intrsThemaNmArray": "교육, 서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "지역화폐",
+      "aplyMtdNm": "방문, 인터넷",
+      "sprtTrgtCn": "입학일 및 신청일 기준 서대문구에 주민등록이 되어 있는 둘째아 이상의 초등학교 입학아동에게 지원합니다. (첫째 아동이 초등학교 입학 시 미대상)",
+      "slctCritCn": "입학일 및 신청일 기준 서대문구에 주민등록이 되어 있는 둘째아 이상의 초등학교 입학아동에게 지원합니다. 첫째 아동이 초등학교 입학 시 미대상이며, 주민등록등본상 다자녀가구임이 확인불가할 시 가족관계증명서를 추가 요청할 수 있습니다.",
+      "alwServCn": "입학아동의 보호자에게 둘째아 10만원, 셋째아 이상 20만원 상당의 서대문사랑상품권(지역화폐)로 지급합니다. 서울페이+ 앱으로 지원함에 따라 신청자와 핸드폰명의자, 서울페이+ 가입대상자의 성명이 일치해야 지급할 수 있습니다.",
+      "aplyMtdCn": "정부24(보조금24) 온라인 신청 또는 주소지 관할 동주민센터 방문 신청이 가능합니다.",
+      "lastModYmd": "20261002",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-330-3840",
+          "wlfareInfoReldNm": "서대문구청 가족정책과 출산다문화팀"
         }
       ],
       "homepages": []
@@ -2492,6 +2891,38 @@
       "homepages": []
     }
   },
+  "WLF00004584": {
+    "modified": "20260820",
+    "detail": {
+      "servId": "WLF00004584",
+      "servNm": "법정저소득 및 셋째아 필요경비 지원",
+      "enfcBgngYmd": "20180101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경기도 안양시 복지문화국 여성가족과",
+      "ctpvNm": "경기도",
+      "sggNm": "안양시",
+      "servDgst": "법정저소득 및 다자녀가정(셋째 이상) 교육비 지원으로 공보육 체계 강화 및 출산 장려",
+      "lifeNmArray": "영유아",
+      "trgterIndvdlNmArray": "저소득, 한부모·조손",
+      "intrsThemaNmArray": "입양·위탁, 서민금융",
+      "sprtCycNm": "분기",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "어린이집을 이용하는 만5세 이하 법정저소득 및 셋째아 이상 아동※ 우리시 관내 어린이집을 이용하고, 부모 중 1명 이상과 보육아동 주소지가 우리시 관내이여야 함※ 법정 저소득 아동 기준① 국민기초생활보장법에 따른 수급자② 한부모가족지원법에 따른 보호대상자로 선정된 한부모 가정 아동 ③ 국민기초생활보장법에 의한 차상위 계층의 자녀④아동복지법 제16조에 의한 아동복지시설에서 생활중인 만3~5세 아동 ⑤ 여성폭력피해자 보호시설(가정, 성폭력), 성매매피해자 지원시설에 입소한 여성의 동반자녀 (재소 증빙서 징구 필요)⑥ 모, 부자(일시)보호시설 등에 입소한 자의 동반자녀 등⑦ 미혼모자 공동생활 가정에 입소한 자의 동반 자녀 (재소 증빙서 징구 필요)",
+      "slctCritCn": "법정저소득 및 셋째아 이상/ 관내 어린이집 이용 및 부모 중 1명 이상과 보육아동의 주소지가 우리시 관내이어야 함",
+      "alwServCn": "[보육나이 4~5세('20~'21년생)]○ 특별활동비·현장학습비: 최대 분기별 60천원       (적용기간: 2026년 3월~2027년 2월)[보육나이 0~3세('22~'26년생)]○ 특별활동비 : 최대 월 60천원○ 현장학습비 : 최대 분기별 90천원※ 대상 아동의 특별활동비 및 현장학습비 납부 금액 지원(최대 지원한도액 초과 불가)※ 2025년 하반기부터 유아 필요경비를 지원하는 '무상보육 지원' 도비보조사업이 시행됨에 따라 무상보육 지원을 받는 대상 아동은 시자체 필요경비 신청 시 최대 분기별 60천원만 신청 가능",
+      "aplyMtdCn": "부모가 어린이집에 특별활동비 및 현장학습비 선납 후 어린이집을 통해 신청하고 부모계좌로 지급(분기별 신청 및 지급)",
+      "lastModYmd": "20260820",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "031-8045-5588",
+          "wlfareInfoReldNm": "안양시청 여성가족과"
+        }
+      ],
+      "homepages": []
+    }
+  },
   "WLF00003105": {
     "modified": "20260820",
     "detail": {
@@ -2679,6 +3110,37 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "02-2627-1468",
           "wlfareInfoReldNm": "금천구청 가족정책과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00002667": {
+    "modified": "20260820",
+    "detail": {
+      "servId": "WLF00002667",
+      "servNm": "첫돌축하금 지원",
+      "enfcBgngYmd": "20080101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 광진구 복지국 가정복지과",
+      "ctpvNm": "서울특별시",
+      "sggNm": "광진구",
+      "servDgst": "2022. 1. 1. 이후 출생한 관내 셋째아 이상 출산 가정에 축하금을 지원하여 출산을 축하하고 출산장려 분위기 조성",
+      "lifeNmArray": "영유아, 임신 · 출산",
+      "intrsThemaNmArray": "임신·출산, 서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문, 인터넷",
+      "sprtTrgtCn": "1) 지원대상  - 신생아의 출생일포함 첫돌축하금 지원일 까지 계속하여 신생아와 동일 세대 구에 주민등록을 두고 실제 거주하고 있는 신생아의 부 또는 모, 보호자  - 신생아와 주민등록표상 동일 세대원 2) 지원기준  -  첫째아 1,000천원 / 둘째아 1,000천원 /셋째아 1,000천원/ 넷째아2,000천원/ 다섯째아 이상 3,000천원 3) 신청기간 : 출생일 1년기준 경과후 6개월 이내",
+      "slctCritCn": "신생아의 출생일부터 지원신청일 현재까지 광진구에 주민등록을 두고 거주하며, 신생아와 주민등록표상 동일세대원인 보호자",
+      "alwServCn": "지원기준에 따른 현금 일시금 지급- 셋째아 1,000천원/ 넷째아 2,000천원/ 다섯째아이상 3,000천원",
+      "aplyMtdCn": "1) 신청방법 : 출생신고일부터 6개월 이내에 주소지 동 주민센터 방문신청 또는 행복출산 온라인 신청    2) 지급시기 및 지급방법   - 지급일 : 매월1일부터 말일까지 신청분을 익월 15일에 지급   - 지급방법 : 신청인 계좌이체",
+      "lastModYmd": "20260820",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-450-7079",
+          "wlfareInfoReldNm": "광진구청 가정복지과"
         }
       ],
       "homepages": []
@@ -4476,6 +4938,37 @@
       "homepages": []
     }
   },
+  "WLF00001658": {
+    "modified": "20260808",
+    "detail": {
+      "servId": "WLF00001658",
+      "servNm": "출생축하 지원",
+      "enfcBgngYmd": "20060102",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경기도 파주시 복지정책국 여성가족과",
+      "ctpvNm": "경기도",
+      "sggNm": "파주시",
+      "servDgst": "출산율 저하 등 사회문제에 적극 대응하고 출산과 양육하기 좋은 환경에 기여하고자 자녀를 출산한 가정에 출생축하금을 지원하고자 함",
+      "lifeNmArray": "영유아",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문, 인터넷",
+      "sprtTrgtCn": "출생신고일 현재 시에 주민등록을 두고 거주하는 보호자로 대상자녀가 주민등록상 동일 세대원인 가정에 출산축하금 지원",
+      "slctCritCn": "첫째자녀 100만원(최초 10만원, 1년 뒤 90만원)둘째자녀 200만원(최조 30만원, 1년 뒤 170만원)셋째자녀 이상 300만원(최초 100만원, 1년 뒤 200만원) 지원",
+      "alwServCn": "신청일 익월 15일 지급",
+      "aplyMtdCn": "1. 온라인 신청 : 정부24 (행복출산원스톱서비스)\r2. 방문 신청 : 관할 행정복지센터",
+      "lastModYmd": "20260808",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "031-940-4422",
+          "wlfareInfoReldNm": "파주시청 여성가족과"
+        }
+      ],
+      "homepages": []
+    }
+  },
   "WLF00003868": {
     "modified": "20260808",
     "detail": {
@@ -4594,6 +5087,37 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "061-450-5279",
           "wlfareInfoReldNm": "무안군청 사회복지과"
+        }
+      ],
+      "homepages": []
+    }
+  },
+  "WLF00002477": {
+    "modified": "20260808",
+    "detail": {
+      "servId": "WLF00002477",
+      "servNm": "어린이집 입학준비금 지원",
+      "enfcBgngYmd": "20180101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경기도 안양시 복지문화국 여성가족과",
+      "ctpvNm": "경기도",
+      "sggNm": "안양시",
+      "servDgst": "출산장려 및 영유아교육비 부담 경감으로 공보육 체계 강화",
+      "lifeNmArray": "영유아",
+      "intrsThemaNmArray": "교육, 서민금융",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "만5세 이하 아동이 안양시 최초로 어린이집 입소 시 입학준비금 지원\r※ 부모 중 1명 이상과 아동이 우리시 거주자이며, 관내 어린이집 이용 시 지원",
+      "slctCritCn": "어린이집 안양시 최초 입소 시/관내 어린이집 이용 및 부모 중 1명 이상과 보육아동의 거주지가 우리시 관내이어야함",
+      "alwServCn": "어린이집 입학준비금 최대 10만원(최초 1회)\r  ※ 입학준비금 10만원 미만 시 지원 아동의 어린이집 입학준비금 금액만 지원",
+      "aplyMtdCn": "부모가 어린이집에 입학준비금 선납 후 어린이집을 통해 신청하고 부모계좌로 지급(월별 신청 및 지급)",
+      "lastModYmd": "20260808",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "031-8045-5588",
+          "wlfareInfoReldNm": "안양시청 여성가족과"
         }
       ],
       "homepages": []
@@ -6227,43 +6751,6 @@
         }
       ],
       "homepages": []
-    }
-  },
-  "WLF00004081": {
-    "modified": "20260801",
-    "detail": {
-      "servId": "WLF00004081",
-      "servNm": "아동치과주치의사업",
-      "enfcBgngYmd": "20140101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "전남광주통합특별시 동구 보건소 공공보건과",
-      "ctpvNm": "전남광주통합특별시",
-      "sggNm": "동구",
-      "servDgst": "동구 내 저소득 아동(초등학생) 의료비를 지원하여 구강건강 수준 향상 및 구강건강 불평등 해소에 기여하기 위한 사업입니다.",
-      "lifeNmArray": "아동",
-      "trgterIndvdlNmArray": "저소득",
-      "sprtCycNm": "수시",
-      "srvPvsnNm": "기타",
-      "aplyMtdNm": "방문, 전화",
-      "sprtTrgtCn": "기초수급권자, 차상위 가정의 초등학생 및 기준 중위소득 120% 이하 가정의 초등학생을 지원합니다.",
-      "slctCritCn": "기초수급 및 차상위, 중위소득 120% 이하",
-      "alwServCn": "저소득 아동 대상 치과의료비 지원사업으로 치과에서 예방진료 및 치료를 받은 내역을 바탕으로 치과에 시술비 지급(1인당 최대40만원 차등지원)",
-      "aplyMtdCn": "신청 방법 : 보건소 방문 및 전화 신청(062-608-3326)              - 대상자 가능여부 확인->대상자 선정->보건소 방문하여 구강 검진->치과 의뢰",
-      "lastModYmd": "20260801",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "062-608-3261",
-          "wlfareInfoReldNm": "전남광주통합특별시 동구보건소"
-        }
-      ],
-      "homepages": [
-        {
-          "wlfareInfoDtlCd": "020",
-          "wlfareInfoReldCn": "https://www.donggu.kr/index.es?sid=a7",
-          "wlfareInfoReldNm": "전남광주통합특별시 동구보건소"
-        }
-      ]
     }
   },
   "WLF00003422": {
@@ -7977,38 +8464,6 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "043-730-3784",
           "wlfareInfoReldNm": "옥천군 성장정책과"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00006646": {
-    "modified": "20260723",
-    "detail": {
-      "servId": "WLF00006646",
-      "servNm": "부산광역시 남구 장애인가정 출산 및 양육지원 사업",
-      "enfcBgngYmd": "20250101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "부산광역시 남구 주민복지국 주민복지과",
-      "ctpvNm": "부산광역시",
-      "sggNm": "남구",
-      "servDgst": "부산광역시 남구에 거주하는 장애인가정의 안정적 출산과 양육환경을 조성하기 위함",
-      "lifeNmArray": "청년, 중장년",
-      "trgterIndvdlNmArray": "장애인",
-      "intrsThemaNmArray": "서민금융",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "출산지원금-부가 등록장애인인 가정(출생일 기준 1년전부터 남구 거주)양육지원금-부 또는 모가 등록 장애인인 가정(신청일 기준 1년전부터 남구거주, 36개월 이하 영유아 양육)",
-      "slctCritCn": "◯ 출산지원금 : 출생아 출생일을 기준으로 1년 전부터 신청일 현재까지 계속하여 부산광역시 남구에 주민등록을 두고 거주하는 장애인 가정(보건복지부 여성장애인 출산비용지원사업과 중복지원 제외)◯ 양육지원금 : 36개월 이하 영유아를 양육하면서 신청일 기준으로 1년 전부터 계속하여 부산광역시 남구에 주민등록을 두고 거주하는 장애인 가정",
-      "alwServCn": "출산지원금 1회 1,000천원양육지원금 월 100천원, 최대 36개월 지급",
-      "aplyMtdCn": "주소지 동 행정복지센터 방문 신청",
-      "lastModYmd": "20260723",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "051 607 4336",
-          "wlfareInfoReldNm": "남구청 주민복지과 장애인복지팀"
         }
       ],
       "homepages": []
@@ -10758,38 +11213,6 @@
           "wlfareInfoReldNm": "청도군보건소"
         }
       ]
-    }
-  },
-  "WLF00003546": {
-    "modified": "20260723",
-    "detail": {
-      "servId": "WLF00003546",
-      "servNm": "여성장애인 가사도우미 사업",
-      "enfcBgngYmd": "20170101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "충청북도 진천군 복지행정국 가족친화과",
-      "ctpvNm": "충청북도",
-      "sggNm": "진천군",
-      "servDgst": "여성장애인의 임신·출산·육아 및 가사활동 지원과 관련한 종합적인 서비스를 제공하여 여성장애인들의 일상생활을 지원하고 사회참여 확대",
-      "lifeNmArray": "청년, 중장년, 노년, 임신 · 출산",
-      "trgterIndvdlNmArray": "장애인",
-      "intrsThemaNmArray": "임신·출산",
-      "sprtCycNm": "주",
-      "srvPvsnNm": "프로그램/서비스(서비스)",
-      "aplyMtdNm": "방문, 전화",
-      "sprtTrgtCn": "장애인복지법 제32조에 의한 등록장애인임신, 출산 또는 영유아 자녀를 둔 여성장애인중증 및 고령의 독거 여성장애인",
-      "slctCritCn": "장애인복지법 제32조에 의한 등록장애인임신, 출산 또는 영유아 자녀를 둔 여성장애인중증 및 고령의 독거 여성장애인",
-      "alwServCn": "서비스(가사 출산, 양육 등 지원)",
-      "aplyMtdCn": "내방 및 전화문의",
-      "lastModYmd": "20260723",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "043-539-3943",
-          "wlfareInfoReldNm": "진천군청 가족친화과"
-        }
-      ],
-      "homepages": []
     }
   },
   "WLF00002416": {
@@ -14755,35 +15178,6 @@
       "homepages": []
     }
   },
-  "WLF00006555": {
-    "modified": "20260710",
-    "detail": {
-      "servId": "WLF00006555",
-      "servNm": "민간가정어린이집 차액보육료 지원",
-      "enfcBgngYmd": "20120801",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "세종특별자치시 보건복지국 인구여성가족과",
-      "ctpvNm": "세종특별자치시",
-      "servDgst": "정부 미지원 어린이집(민간, 가정)에 재원 중인 3~5세 영유아의 실질적인 무상보육을 위해 누리과정 차액보육료 지원",
-      "lifeNmArray": "영유아",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "전자바우처(바우처)",
-      "aplyMtdNm": "방문, 인터넷",
-      "sprtTrgtCn": "만 3~5세 민간, 가정 어린이집에 재원 중인 영유아",
-      "slctCritCn": "세종시 민간 가정어린이집에 재원 중인 만3~5세 영유아의 차액보육료 지원",
-      "alwServCn": "3~5세 민간가정어린이집 누리과정 차액보육료 지원",
-      "aplyMtdCn": "관내 어린이집 이용 시 보육료 자격 변경 신청으로 차액보육료 지원 자격 취득",
-      "lastModYmd": "20260710",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "044-300-3734",
-          "wlfareInfoReldNm": "세종특별자치시 보건복지국 인구여성가족과"
-        }
-      ],
-      "homepages": []
-    }
-  },
   "WLF00003777": {
     "modified": "20260710",
     "detail": {
@@ -16682,38 +17076,6 @@
       "homepages": []
     }
   },
-  "WLF00005383": {
-    "modified": "20260703",
-    "detail": {
-      "servId": "WLF00005383",
-      "servNm": "취약계층 및 셋째아 이상 산후조리비용 지원",
-      "enfcBgngYmd": "20200101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "경상남도 창원시 창원보건소 건강관리과",
-      "ctpvNm": "경상남도",
-      "sggNm": "창원시",
-      "servDgst": "경제적 부담경감 및 출산친화적 사회적 분위기 조성",
-      "lifeNmArray": "영유아, 아동, 임신 · 출산",
-      "trgterIndvdlNmArray": "다자녀, 저소득",
-      "intrsThemaNmArray": "임신·출산, 서민금융",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "지역화폐",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "관내 1년이상 주소를 둔 기초생활수급권자, 차상위계층, 셋째아 이상 출산가구",
-      "slctCritCn": "관내 1년이상 주소를 둔 기초생활수급권자, 차상위계층, 셋째아 이상 출산가구",
-      "alwServCn": "창원사랑 모바일 상품권 50만원 지원",
-      "aplyMtdCn": "보건소 방문신청(본인 또는 가족)->접수->자격확인 및 등록-> 창원사랑상품권 구매 후 문자 발송",
-      "lastModYmd": "20260703",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "055-225-5783",
-          "wlfareInfoReldNm": "창원보건소 건강관리과"
-        }
-      ],
-      "homepages": []
-    }
-  },
   "WLF00005342": {
     "modified": "20260703",
     "detail": {
@@ -17126,6 +17488,35 @@
       "homepages": []
     }
   },
+  "WLF00004778": {
+    "modified": "20260703",
+    "detail": {
+      "servId": "WLF00004778",
+      "servNm": "저소득 한부모가족 명절위문금 지원",
+      "enfcBgngYmd": "20220101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "서울특별시 강북구 복지생활국 여성가족과",
+      "ctpvNm": "서울특별시",
+      "sggNm": "강북구",
+      "servDgst": "명절을 맞아 저소득 한부모가족 가구에게 명절 위문금을 제공하여 행복한 명절을 맞이하기위해 지원하고자 함.",
+      "trgterIndvdlNmArray": "한부모·조손",
+      "intrsThemaNmArray": "서민금융",
+      "sprtCycNm": "반기",
+      "srvPvsnNm": "현금지급",
+      "sprtTrgtCn": "관내 거주 저소득 한부모가족(소득인정액이 기준 중위소득 65% 이하 가구)※ 국민기초 생활보장 생계·의료급여 수급가구 제외",
+      "slctCritCn": "관내 거주 저소득 한부모가족(소득인정액이 기준 중위소득 65% 이하 가구)※ 국민기초 생활보장 생계·의료급여 수급가구 제외연 2회(설날, 추석) 저소득 한부모가족에게 명절위문금(1회 50,000원) 지급",
+      "alwServCn": "현급 지급(1회 50,000원)",
+      "lastModYmd": "20260703",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "02-901-6706",
+          "wlfareInfoReldNm": "강북구청 여성가족과"
+        }
+      ],
+      "homepages": []
+    }
+  },
   "WLF00004771": {
     "modified": "20260703",
     "detail": {
@@ -17152,35 +17543,6 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "055-570-4036",
           "wlfareInfoReldNm": "의령군보건소 건강증진과"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00004778": {
-    "modified": "20260703",
-    "detail": {
-      "servId": "WLF00004778",
-      "servNm": "저소득 한부모가족 명절위문금 지원",
-      "enfcBgngYmd": "20220101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "서울특별시 강북구 복지생활국 여성가족과",
-      "ctpvNm": "서울특별시",
-      "sggNm": "강북구",
-      "servDgst": "명절을 맞아 저소득 한부모가족 가구에게 명절 위문금을 제공하여 행복한 명절을 맞이하기위해 지원하고자 함.",
-      "trgterIndvdlNmArray": "한부모·조손",
-      "intrsThemaNmArray": "서민금융",
-      "sprtCycNm": "반기",
-      "srvPvsnNm": "현금지급",
-      "sprtTrgtCn": "관내 거주 저소득 한부모가족(소득인정액이 기준 중위소득 65% 이하 가구)※ 국민기초 생활보장 생계·의료급여 수급가구 제외",
-      "slctCritCn": "관내 거주 저소득 한부모가족(소득인정액이 기준 중위소득 65% 이하 가구)※ 국민기초 생활보장 생계·의료급여 수급가구 제외연 2회(설날, 추석) 저소득 한부모가족에게 명절위문금(1회 50,000원) 지급",
-      "alwServCn": "현급 지급(1회 50,000원)",
-      "lastModYmd": "20260703",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "02-901-6706",
-          "wlfareInfoReldNm": "강북구청 여성가족과"
         }
       ],
       "homepages": []
@@ -17726,37 +18088,6 @@
       "homepages": []
     }
   },
-  "WLF00003089": {
-    "modified": "20260703",
-    "detail": {
-      "servId": "WLF00003089",
-      "servNm": "임산부 진료비 플러스 사업",
-      "enfcBgngYmd": "20200701",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "경상남도 창원시 창원보건소 건강관리과",
-      "ctpvNm": "경상남도",
-      "sggNm": "창원시",
-      "servDgst": "경제적 부담 경감 및 출산 친화적 사회분위기 조성으로 출산율 안정에 기여",
-      "lifeNmArray": "청년",
-      "intrsThemaNmArray": "서민금융",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "신청일 기준 창원시에 1년 이상 주소를 둔 임산부(2020.01.01.~ 신청일 현재 임산부)",
-      "slctCritCn": "신청일 기준 창원시에 1년 이상 주소를 둔 임산부(2020.01.01.~ 신청일 현재 임산부)",
-      "alwServCn": "국민행복 카드 소진 후 임신·출산 진료비 최대 20만원 지원",
-      "aplyMtdCn": "신청일 기준 임산부 주민등록주소지 관할 보건소 방문 신청",
-      "lastModYmd": "20260703",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "055-225-7198",
-          "wlfareInfoReldNm": "창원보건소"
-        }
-      ],
-      "homepages": []
-    }
-  },
   "WLF00004136": {
     "modified": "20260703",
     "detail": {
@@ -18230,6 +18561,36 @@
       "homepages": []
     }
   },
+  "WLF00000482": {
+    "modified": "20260703",
+    "detail": {
+      "servId": "WLF00000482",
+      "servNm": "영유아 정장제 지원",
+      "enfcBgngYmd": "20100101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "충청북도 제천시 보건소 건강관리과",
+      "ctpvNm": "충청북도",
+      "sggNm": "제천시",
+      "servDgst": "영유아 정장제(유산균) 지원으로 영아의 건강한 성장발달 도모 및 제천시 관내 모유수유 실태 조사",
+      "lifeNmArray": "영유아",
+      "sprtCycNm": "1회성",
+      "srvPvsnNm": "현물지급",
+      "aplyMtdNm": "방문",
+      "sprtTrgtCn": "제천시에 주민등록을 둔 만5개월 ~ 첫 돌 전 영아",
+      "slctCritCn": "대상자가 제천시에 주민등록을 두어야 하며, 만5개월~첫 돌 전이어야 함",
+      "alwServCn": "지원대상 기간 내 정장제 3통 지급(1회 방문)",
+      "aplyMtdCn": "아기수첩 지참하여 보건소 직접 방문, 지원 신청",
+      "lastModYmd": "20260703",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "043-641-3203",
+          "wlfareInfoReldNm": "제천시 건강관리과"
+        }
+      ],
+      "homepages": []
+    }
+  },
   "WLF00001401": {
     "modified": "20260703",
     "detail": {
@@ -18257,36 +18618,6 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "031-6193-2326",
           "wlfareInfoReldNm": "용인시 여성가족과"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00000482": {
-    "modified": "20260703",
-    "detail": {
-      "servId": "WLF00000482",
-      "servNm": "영유아 정장제 지원",
-      "enfcBgngYmd": "20100101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "충청북도 제천시 보건소 건강관리과",
-      "ctpvNm": "충청북도",
-      "sggNm": "제천시",
-      "servDgst": "영유아 정장제(유산균) 지원으로 영아의 건강한 성장발달 도모 및 제천시 관내 모유수유 실태 조사",
-      "lifeNmArray": "영유아",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "현물지급",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "제천시에 주민등록을 둔 만5개월 ~ 첫 돌 전 영아",
-      "slctCritCn": "대상자가 제천시에 주민등록을 두어야 하며, 만5개월~첫 돌 전이어야 함",
-      "alwServCn": "지원대상 기간 내 정장제 3통 지급(1회 방문)",
-      "aplyMtdCn": "아기수첩 지참하여 보건소 직접 방문, 지원 신청",
-      "lastModYmd": "20260703",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "043-641-3203",
-          "wlfareInfoReldNm": "제천시 건강관리과"
         }
       ],
       "homepages": []
@@ -19580,6 +19911,37 @@
       "homepages": []
     }
   },
+  "WLF00000112": {
+    "modified": "20260630",
+    "detail": {
+      "servId": "WLF00000112",
+      "servNm": "출산진료비 지원",
+      "enfcBgngYmd": "20160101",
+      "enfcEndYmd": "99991231",
+      "bizChrDeptNm": "경상남도 밀양시 보건소 건강증진과",
+      "ctpvNm": "경상남도",
+      "sggNm": "밀양시",
+      "servDgst": "저출산을 극복하고 출산가정의 경제적 부담 경감",
+      "lifeNmArray": "청년, 중장년, 임신 · 출산",
+      "intrsThemaNmArray": "임신·출산, 서민금융",
+      "sprtCycNm": "월",
+      "srvPvsnNm": "현금지급",
+      "aplyMtdNm": "방문, 인터넷",
+      "sprtTrgtCn": "출생아 출생일 기준 6개월 이전부터 계속하여 관내에 주민등록을 두고 실제 거주하고 있는 출산자다만 거주기간이 6개월 미만인경우 나머지 기간이 경과해야 지원/ 관내 분만의료기관에서 출산한 경우에 한함",
+      "slctCritCn": "출생아 출생일 기준 6개월 이전부터 계속하여 관내에 주민등록을 두고 실제 거주하고 있는 출산자관내 분만의료기관에서 출산한 경우에 한함",
+      "alwServCn": "관내 분만 의료기관에서 출산한 경우 법정 본인부담금 및 비급여 진료비 50만원 범위에서 지원",
+      "aplyMtdCn": "출생 신고 시 출생증명서 의료기관 출산 진료비 영수증 지참하여 읍면동 신청",
+      "lastModYmd": "20260630",
+      "inqpl": [
+        {
+          "wlfareInfoDtlCd": "010",
+          "wlfareInfoReldCn": "055-359-7050",
+          "wlfareInfoReldNm": "밀양시 건강증진과"
+        }
+      ],
+      "homepages": []
+    }
+  },
   "WLF00004435": {
     "modified": "20260630",
     "detail": {
@@ -19896,67 +20258,6 @@
       "homepages": []
     }
   },
-  "WLF00006170": {
-    "modified": "20250918",
-    "detail": {
-      "servId": "WLF00006170",
-      "servNm": "기후동행카드 다자녀·저소득층 할인제도 운영",
-      "enfcBgngYmd": "20250914",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "서울특별시 교통실 교통기획관 교통정책과",
-      "ctpvNm": "서울특별시",
-      "servDgst": "- 출산 친화 분위기 조성 및 교통복지 실현을 위해 맞춤형 할인지원 필요\n- 다자녀부모 및 저소득층에 기후동행카드 권종당 최대 17천원 할인",
-      "trgterIndvdlNmArray": "다자녀",
-      "sprtCycNm": "부정기",
-      "srvPvsnNm": "기타",
-      "aplyMtdNm": "인터넷",
-      "sprtTrgtCn": "- 다자녀 할인 : (2자녀) 권종당 7천원 할인 / (3자녀) 권종당 17천원 할인- 저소득층(국민기초생활보장법에 따른 기초생활수급자 및 차상위계층) 할인 : 권종당 17천원 할인대중교통 전용 : (2자녀) 55천원, (3자녀) 45천원, (저소득층) 45천원대중교통+따릉이 : (2자녀) 58천원, (3자녀) 48천원, (저소득층) 48천원대중교통+한강버스 : (2자녀) 60천원, (3자녀) 50천원, (저소득층) 50천원대중교통+따릉이+한강버스 : (2자녀) 63천원, (3자녀) 53천원, (저소득층) 53천원",
-      "slctCritCn": "- 다자녀 부모 : 2명 이상 자녀 양육, 단 자녀 1명 이상은 18세 이하- 저소득층 : ‘국민기초생활보장법’에 따른 기초생활수급자 및 차상위계층",
-      "alwServCn": "기후동행카드 할인으로 급여서비스가 아님",
-      "aplyMtdCn": "(선불 실물, 선불 모바일) 티머니 카드&페이 홈페이지에서 자격요건 인증 후 충전(후불) 티머니 카드&페이 홈페이지에서 자격요건 인증 후 사용",
-      "lastModYmd": "20250918",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "02-2133-2226",
-          "wlfareInfoReldNm": "서울특별시 교통정책과"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00003084": {
-    "modified": "20250812",
-    "detail": {
-      "servId": "WLF00003084",
-      "servNm": "한부모가족복지시설 퇴소자 자립정착금",
-      "enfcBgngYmd": "20210101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "경상남도 통영시 문화복지국 여성가족과",
-      "ctpvNm": "경상남도",
-      "sggNm": "통영시",
-      "servDgst": "한부모가족의 생활 안정 및 자립기반 조성과 복지 증진",
-      "lifeNmArray": "아동, 중장년",
-      "trgterIndvdlNmArray": "한부모·조손",
-      "intrsThemaNmArray": "보호·돌봄, 서민금융",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "한부모가족복지시설(신애원, 엄마와아기)에서 2년 이상 거주 후 퇴소가구(가구당 5,000천원 지원)",
-      "slctCritCn": "기준 중위소득 100% 및 한부모가족복지시설 2년이상 거주",
-      "alwServCn": "퇴소 세대당 5백만원 1회 지원",
-      "aplyMtdCn": "한부모가족복지시설 퇴소전 시설 및 시청 여성가족과 신청",
-      "lastModYmd": "20250812",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "055-650-4654",
-          "wlfareInfoReldNm": "통영시청 여성가족과"
-        }
-      ],
-      "homepages": []
-    }
-  },
   "WLF00005700": {
     "modified": "20250806",
     "detail": {
@@ -20266,33 +20567,6 @@
       "homepages": []
     }
   },
-  "WLF00002815": {
-    "modified": "20250627",
-    "detail": {
-      "servId": "WLF00002815",
-      "servNm": "일반아동 보육료 차액지원",
-      "enfcBgngYmd": "20180301",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "서울특별시 여성가족정책실 영유아담당관",
-      "ctpvNm": "서울특별시",
-      "servDgst": "정부미지원시설인 민간·가정어린이집을 이용하고 있는 3~5세 아동에 대한 보육료 차액 지원을 통해 보호자의 육아 부담 해소와 건전한 양육 분위기를 조성",
-      "lifeNmArray": "영유아",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "기타",
-      "sprtTrgtCn": "정부미지원시설인 민간·가정어린이집을 이용하고 있는 3~5세 아동(서울시 소재 어린이집을 이용하는 경우)",
-      "slctCritCn": "서울시 소재 정부 미지원 어린이집을 이용하는  만3~5세 유아",
-      "alwServCn": "보육료 수납한도액과 정부지원 보육료의 차액 만큼 차액보육료 지원- 3세 : 월 208,300원- 4~5세 : 월 187,300원",
-      "lastModYmd": "20250627",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "02-120",
-          "wlfareInfoReldNm": "서울다산콜"
-        }
-      ],
-      "homepages": []
-    }
-  },
   "WLF00005628": {
     "modified": "20250619",
     "detail": {
@@ -20318,137 +20592,6 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "033-250-4803",
           "wlfareInfoReldNm": "춘천시청 아동정책과"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00003379": {
-    "modified": "20250619",
-    "detail": {
-      "servId": "WLF00003379",
-      "servNm": "한부모가족 맞춤형 서비스 지원",
-      "enfcBgngYmd": "20210101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "인천광역시 계양구 주민복지국 여성보육과",
-      "ctpvNm": "인천광역시",
-      "sggNm": "계양구",
-      "servDgst": "한부모가족 가족기능 유지 및 건강하고 문화적인 생활을 영위할 수 있도록 지원",
-      "lifeNmArray": "아동, 청소년",
-      "trgterIndvdlNmArray": "한부모·조손",
-      "intrsThemaNmArray": "서민금융",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "sprtTrgtCn": "한부모가족지원법에 의한 지원대상자 중 기준중위소득 63% 이하인 한부모가족",
-      "slctCritCn": "한부모가족지원법에 따른 지원대상자 중 기준중위소득 63% 이하인 한부모가족 자녀 및 부모(국민기초생활보장법에 의한 생계급여 수급자 가구 제외)",
-      "alwServCn": "아동양육비, 교통비, 학용품비 지원",
-      "lastModYmd": "20250619",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "032-450-5128",
-          "wlfareInfoReldNm": "계양구청 여성보육과"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00006026": {
-    "modified": "20250614",
-    "detail": {
-      "servId": "WLF00006026",
-      "servNm": "서울시 중소기업 워라밸 포인트제 서울형 출산휴가급여 지원",
-      "enfcBgngYmd": "20250401",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "서울특별시 여성가족실 저출생담당관",
-      "ctpvNm": "서울특별시",
-      "servDgst": "'서울시 중소기업 워라밸 포인트제'는 서울시 소재 중소기업이 아이 키우기 좋은 기업으로 성장할 수 있도록 \n서울시 소재 중소기업에 양육친화, 일·생활 균형 실적에 따라 인센티브를 지원하는 사업입니다.\n\n'서울형 출산휴가급여 지원'은 '서울시 중소기업 워라밸 포인트제' 참여기업에 제공되는 인센티브 중 하나로,\n서울시 중소기업 워라밸 포인트제 소속 출산휴가자의 출산휴가 마지막 30일에 대한 근로자 소득을 보전함으로써 \n출산휴가 기간에도 동일한 급여를 받을 수 있는 문화를 확산하고자 하는 사업입니다.",
-      "intrsThemaNmArray": "일자리, 서민금융",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "인터넷",
-      "sprtTrgtCn": "'서울시 중소기업 워라밸 포인트제' 참여 기업에서 근무하는 출산휴가자를 지원합니다.※ 고용노동부 ‘출산전후휴가 급여’ 지급 결정된 출산휴가자에 한함",
-      "slctCritCn": "■ 서울시 중소기업 워라밸 포인트제 참여기업 소속 출산휴가자■ 고용노동부 '출산전후휴가 급여' 지급 결정된 출산휴가자※ 서울시 중소기업 워라밸 포인트제에 대한 자세한 사항은 관련 누리집(https://www.pointseoul.or.kr/) 참조(서울시 소재 중소기업 신청 가능)",
-      "alwServCn": "'서울시 중소기업 워라밸 포인트제' 참여 기업에서 근무하는 출산휴가자를 지원합니다.- 출산전후휴가 90일 중 마지막 30일에 대한 통상임금에서 정부지원금을 제외한 출산휴가 급여 지원(최대 90만원)※ 고용노동부 ‘출산전후휴가 급여’ 지급 결정된 출산휴가자에 한함",
-      "aplyMtdCn": "■ ① 서울시 중소기업 워라밸 포인트제 홈페이지를(https://pointseoul.or.kr/) 통해 온라인 신청을 합니다.■ ② 서울시여성가족재단에서 기업에 방문하여 포인트를 산정하고, '서울시 워라밸 포인트 기업'으로 선정합니다.■ ③ '서울시 워라밸 포인트 기업' 소속 근로자가 출산휴가자를 갑니다.■ ④ 고용24 홈페이지 등을 통해 고용노동부 '출산전후휴가 급여'를 신청하고 결정통지서를 받습니다.■ ⑤ 다시 서울시 중소기업 워라밸 포인트제 홈페이지(https://pointseoul.or.kr/)에 접속해서 '서울형 출산휴가급여 지원'을 신청하면 됩니다.※ 자세한 신청방법, 단계별 신청서 및 구비서류는 서울시 중소기업 워라밸 포인트제 홈페이지(https://pointseoul.or.kr/)를 참조하시기 바랍니다.",
-      "lastModYmd": "20250614",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "02-3280-6360",
-          "wlfareInfoReldNm": "서울특별시 여성가족재단"
-        }
-      ],
-      "homepages": [
-        {
-          "wlfareInfoDtlCd": "020",
-          "wlfareInfoReldCn": "https://www.pointseoul.or.kr/",
-          "wlfareInfoReldNm": "서울특별시 여성가족재단"
-        }
-      ]
-    }
-  },
-  "WLF00006025": {
-    "modified": "20250614",
-    "detail": {
-      "servId": "WLF00006025",
-      "servNm": "서울시 중소기업 워라밸 포인트제 육아휴직 동료응원수당",
-      "enfcBgngYmd": "20250401",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "서울특별시 여성가족실 저출생담당관",
-      "ctpvNm": "서울특별시",
-      "servDgst": "'서울시 중소기업 워라밸 포인트제'는 서울시 소재 중소기업이 아이 키우기 좋은 기업으로 성장할 수 있도록 \n서울시 소재 중소기업에 양육친화, 일·생활 균형 실적에 따라 인센티브를 지원하는 사업입니다.\n\n'육아휴직 동료응원수당'은 '서울시 중소기업 워라밸 포인트제' 참여기업에 제공되는 인센티브 중 하나로,\n서울시 중소기업 워라밸 포인트제 소속 육아휴직자 대직자의 업무부담을 덜어주고자 수당을 지원하는 사업입니다.",
-      "intrsThemaNmArray": "일자리, 서민금융",
-      "sprtCycNm": "월",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "인터넷",
-      "sprtTrgtCn": "'서울시 중소기업 워라밸 포인트제' 참여 기업에서 근무하는 육아휴직자 대직자에게 육아휴직자를 지원합니다.※ 고용노동부 ‘육아휴직 업무분담 지원금’ 지급 결정된 업무분담자에 한함",
-      "slctCritCn": "■ 서울시 중소기업 워라밸 포인트제 참여기업 소속 육아휴직자의 대직자■ 고용노동부 '육아휴직 업무분담 지원금' 지급 결정된 육아휴직 업무분담자※ 서울시 중소기업 워라밸 포인트제에 대한 자세한 사항은 관련 누리집(https://www.pointseoul.or.kr/) 참조(서울시 소재 중소기업 신청 가능)",
-      "alwServCn": "'서울시 중소기업 워라밸 포인트제' 참여 기업에서 근무하는 육아휴직자 대직자를 지원합니다.- 육아휴직자 1인당 월 10만원, 최대 1년 수당 지원※ 고용노동부 ‘육아휴직 업무분담 지원금’ 지급 결정된 육아휴직 업무분담자에 한함",
-      "aplyMtdCn": "■ ① 서울시 중소기업 워라밸 포인트제 홈페이지를(https://pointseoul.or.kr/) 통해 온라인 신청을 합니다.■ ② 서울시여성가족재단에서 기업에 방문하여 포인트를 산정하고, '서울시 워라밸 포인트 기업'으로 선정합니다.■ ③ '서울시 워라밸 포인트 기업'에서 육아휴직자가 발생하여 동료가 대직업무를 수행합니다.■ ④ 고용24 홈페이지 등을 통해 고용노동부 '육아휴직 업무분담 지원금'을 신청하고 결정통지서를 받습니다.■ ⑤ 다시 서울시 중소기업 워라밸 포인트제 홈페이지(https://pointseoul.or.kr/)에 접속해서 '육아휴직 동료응원수당'을 신청하면 됩니다.※ 자세한 신청방법, 단계별 신청서 및 구비서류는 서울시 중소기업 워라밸 포인트제 홈페이지(https://pointseoul.or.kr/)를 참조하시기 바랍니다.",
-      "lastModYmd": "20250614",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "02-3280-6360",
-          "wlfareInfoReldNm": "서울특별시 여성가족재단"
-        }
-      ],
-      "homepages": [
-        {
-          "wlfareInfoDtlCd": "020",
-          "wlfareInfoReldCn": "https://www.pointseoul.or.kr/",
-          "wlfareInfoReldNm": "서울특별시 여성가족재단"
-        }
-      ]
-    }
-  },
-  "WLF00005719": {
-    "modified": "20250614",
-    "detail": {
-      "servId": "WLF00005719",
-      "servNm": "산후조리비 지원",
-      "enfcBgngYmd": "20240601",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "경상북도 칠곡군 보건소 건강증진과",
-      "ctpvNm": "경상북도",
-      "sggNm": "칠곡군",
-      "servDgst": "출산가정의 산모들에게 산후조리비를 지원, 경제적 부담을 경감하고 출산장려 분위기 조성으로 저출생 극복 및 인구증가에 기여",
-      "lifeNmArray": "영유아",
-      "intrsThemaNmArray": "서민금융",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "관내 출생신고를 하고 신생아의 출생일을 기준으로 부모가 관내에 3개월 전부터 주민등록을 두고 거주하는 출산가정",
-      "slctCritCn": "관내 출생신고를 하고 신생아의 출생일을 기준으로 부모가 관내에 3개월 전부터 주민등록을 두고 거주하는 출산가정",
-      "alwServCn": "출산 후 6개월 이내 청구",
-      "aplyMtdCn": "사후 청구.신청서류(산후조리 관련 영수증,부모와 출생아의 주민등록등본,산모 명의 통장 사본,신분증) 구비하여 보건소 및 보건지소 방문 신청",
-      "lastModYmd": "20250614",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "054-973-4000",
-          "wlfareInfoReldNm": "칠곡군보건소"
         }
       ],
       "homepages": []
@@ -20730,37 +20873,6 @@
       "homepages": []
     }
   },
-  "WLF00003369": {
-    "modified": "20250603",
-    "detail": {
-      "servId": "WLF00003369",
-      "servNm": "어린이집 원아복 구입비 지원",
-      "enfcBgngYmd": "20190101",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "경상남도 함안군 복지환경국 주민복지과",
-      "ctpvNm": "경상남도",
-      "sggNm": "함안군",
-      "servDgst": "보육 공공성 기반(사회적 책임) 강화 및 함께 키우는 행복한 보육 환경조성을 위하여 관내 어린이집 재원 아동에게 원아복을 지원",
-      "lifeNmArray": "영유아",
-      "intrsThemaNmArray": "서민금융",
-      "sprtCycNm": "1회성",
-      "srvPvsnNm": "현금지급",
-      "aplyMtdNm": "방문",
-      "sprtTrgtCn": "매년초 3. 1. ~ 3. 31. 기준으로 관내 어린이집에 재원중인 아동   * 관내·관외자 포함",
-      "slctCritCn": "매년초 3. 1. ~ 3. 31. 기준으로 관내 어린이집에 재원중인 아동",
-      "alwServCn": "-지원금액 : 아동 1인당 5만원 이내(1회 지급)",
-      "aplyMtdCn": "- 신청기간 : 매년 3. 11. ~ 3. 31.     ※ 4월 1일부터 입소하는 아동은 지원 불가- 신청방법 : 학부모가 원아복구입비 지원신청서 및 구비서류 제출                  ※ 재원 중인 어린이집에 학부모가 직접 신청",
-      "lastModYmd": "20250603",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "055-580-2351",
-          "wlfareInfoReldNm": "함안군 주민복지과"
-        }
-      ],
-      "homepages": []
-    }
-  },
   "WLF00002329": {
     "modified": "20250603",
     "detail": {
@@ -20817,35 +20929,6 @@
           "wlfareInfoDtlCd": "010",
           "wlfareInfoReldCn": "031-860-2262",
           "wlfareInfoReldNm": "동두천시 여성청소년과 여성가족팀"
-        }
-      ],
-      "homepages": []
-    }
-  },
-  "WLF00005632": {
-    "modified": "20240706",
-    "detail": {
-      "servId": "WLF00005632",
-      "servNm": "야간·휴일 시간제보육 어린이집 운영",
-      "enfcBgngYmd": "20240801",
-      "enfcEndYmd": "99991231",
-      "bizChrDeptNm": "충청북도 보건복지국 복지정책과",
-      "ctpvNm": "충청북도",
-      "servDgst": "○ 병원 이용, 취업준비, 맞벌이 등에 따른 개별 보육수요에 대응하기 위해 야간 또는 휴일에 시간단위 보육서비스를 제공하여 양육부담 경감",
-      "lifeNmArray": "영유아",
-      "sprtCycNm": "수시",
-      "srvPvsnNm": "기타",
-      "aplyMtdNm": "방문, 전화",
-      "sprtTrgtCn": "- 지원대상 : 도내 거주 12개월 ~ 6세 취학 전 아동,     - 지원내용 : 이용아동 보육료, 야간·휴일 시간제보육 제공기관 인건비 및 운영비",
-      "slctCritCn": "도내 거주 12개월 ~ 6세 취학 전 아동",
-      "alwServCn": "야간 휴일 시간제보육 어린이집 이용아동 보육료 등 지원",
-      "aplyMtdCn": "○ (이용절차) 제공기관 전화예약 → 서비스 이용 → 이용료 결제(현금 또는 계좌이체)",
-      "lastModYmd": "20240706",
-      "inqpl": [
-        {
-          "wlfareInfoDtlCd": "010",
-          "wlfareInfoReldCn": "043-220-3054",
-          "wlfareInfoReldNm": "충청북도 복지정책과"
         }
       ],
       "homepages": []
