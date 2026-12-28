@@ -1,0 +1,44 @@
+# 커뮤니티에 새 신고가 있으면 이 작업을 일부러 실패로 끝낸다 — GitHub이 운영자에게 메일을 보낸다.
+# 이 기록은 누구나 볼 수 있어 글 내용·이름·건수는 받지도 찍지도 않는다(서버는 참·거짓만 준다).
+# 서버 함수 take_report_alerts는 공지 토큰(NOTICE_TOKEN)의 지문만 안다. 한 신고는 한 번만 알린다.
+# 메일을 받으면: 앱 저장소 docs/account_server.md 「커뮤니티 관리」의 SQL로 보고 지우거나 되살린다.
+name: 커뮤니티 확인
+
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      mail_test:
+        description: '메일이 오는지 시험(일부러 실패)'
+        type: boolean
+        default: false
+
+permissions: {}
+
+concurrency:
+  group: reports
+  cancel-in-progress: false
+
+jobs:
+  reports:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 새 신고가 있는지 묻기
+        env:
+          NOTICE_TOKEN: ${{ secrets.NOTICE_TOKEN }}
+          # 앱에 든 공개 키 — 비밀이 아니다.
+          KEY: sb_publishable_E07SZnn87JLI7yYMIf--Ew_JTcv3Eih
+          URL: https://jnbyotcihrmxefcrzvoq.supabase.co/rest/v1/rpc/take_report_alerts
+          MAIL_TEST: ${{ inputs.mail_test }}
+        run: |
+          if [ "$MAIL_TEST" = 'true' ]; then echo '::error::메일 시험이에요. 신고가 온 것이 아니에요.'; exit 1; fi
+          answer=$(jq -n --arg t "$NOTICE_TOKEN" '{p_token: $t}' \
+            | curl -sS --fail --max-time 30 -X POST "$URL" \
+                -H "apikey: $KEY" -H 'Content-Type: application/json' --data-binary @-)
+          case "$answer" in
+            false) echo '확인할 것이 없어요.' ;;
+            true) echo '::error::커뮤니티에 확인할 것이 있어요. 운영자 화면에서 봐 주세요.'; exit 1 ;;
+            *) echo '::error::서버 답을 읽지 못했어요.'; exit 1 ;;
+          esac
