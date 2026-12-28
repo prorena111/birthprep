@@ -34,7 +34,7 @@ jobs:
           MAIL_TEST: ${{ inputs.mail_test }}
         run: |
           if [ "$MAIL_TEST" = 'true' ]; then echo '::error::메일 시험이에요. 신고가 온 것이 아니에요.'; exit 1; fi
-          answer=$(jq -n --arg t "$NOTICE_TOKEN" '{p_token: $t}' \
+          answer=$(jq -n --arg t "$NOTICE_TOKEN" '{p_token: ($t | gsub("\\s"; ""))}' \
             | curl -sS --fail --max-time 30 -X POST "$URL" \
                 -H "apikey: $KEY" -H 'Content-Type: application/json' --data-binary @-)
           case "$answer" in
