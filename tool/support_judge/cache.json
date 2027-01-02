@@ -608,14 +608,6 @@
    "phaseConf": 1.0,
    "scope": 0.84
   },
-  "307000000105": {
-   "ended": 0.1,
-   "hash": "c9b012b307b63ec0",
-   "personal": 0.98,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.03
-  },
   "307000000109": {
    "ended": 0.02,
    "hash": "50d776f2de0b4f18",
@@ -719,14 +711,6 @@
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.63
-  },
-  "307000000218": {
-   "ended": 0.03,
-   "hash": "ea377bc3a97a9da0",
-   "personal": 0.96,
-   "phase": "afterBirth",
-   "phaseConf": 0.97,
-   "scope": 0.07
   },
   "307000000219": {
    "ended": 0.03,
@@ -1424,14 +1408,6 @@
    "phaseConf": 1.0,
    "scope": 0.75
   },
-  "321000000108": {
-   "ended": 0.02,
-   "hash": "2f5ef8c4a683056b",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.08
-  },
   "321000000111": {
    "ended": 0.02,
    "hash": "671092c549e7fda6",
@@ -1711,14 +1687,6 @@
    "phase": "pregnancy",
    "phaseConf": 1.0,
    "scope": 0.98
-  },
-  "329000000106": {
-   "ended": 0.04,
-   "hash": "d050f9965a127a1d",
-   "personal": 0.93,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.06
   },
   "329000000107": {
    "ended": 0.02,
@@ -3328,14 +3296,6 @@
    "phaseConf": 0.97,
    "scope": 0.97
   },
-  "390000000430": {
-   "ended": 0.02,
-   "hash": "6f68e88f8cff302b",
-   "personal": 0.98,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.07
-  },
   "390000000436": {
    "ended": 0.02,
    "hash": "3e87b6b404635cfc",
@@ -3567,14 +3527,6 @@
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.88
-  },
-  "397000000121": {
-   "ended": 0.02,
-   "hash": "a0418e4f8e2a0501",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 0.99,
-   "scope": 0.07
   },
   "397000000124": {
    "ended": 0.02,
@@ -3903,14 +3855,6 @@
    "phase": "birthReport",
    "phaseConf": 0.92,
    "scope": 0.98
-  },
-  "403000000110": {
-   "ended": 0.02,
-   "hash": "10653750732ecced",
-   "personal": 0.98,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.11
   },
   "403000000114": {
    "ended": 0.02,
@@ -5672,14 +5616,6 @@
    "phaseConf": 0.93,
    "scope": 0.93
   },
-  "451000000122": {
-   "ended": 0.03,
-   "hash": "5e5122f489624b1a",
-   "personal": 0.11,
-   "phase": "afterBirth",
-   "phaseConf": 0.99,
-   "scope": 0.87
-  },
   "451000000129": {
    "ended": 0.02,
    "hash": "8d9ed96d3aad3cb2",
@@ -5975,14 +5911,6 @@
    "phase": "afterBirth",
    "phaseConf": 0.55,
    "scope": 0.97
-  },
-  "457000000118": {
-   "ended": 0.02,
-   "hash": "cc802fcb8cd6601f",
-   "personal": 0.98,
-   "phase": "afterBirth",
-   "phaseConf": 0.89,
-   "scope": 0.03
   },
   "457000000136": {
    "ended": 0.02,
@@ -8256,14 +8184,6 @@
    "phaseConf": 0.99,
    "scope": 0.97
   },
-  "507000000750": {
-   "ended": 0.02,
-   "hash": "0fedc5e01be66e6a",
-   "personal": 0.93,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.11
-  },
   "507000000755": {
    "ended": 0.02,
    "hash": "20b246356a954358",
@@ -8391,14 +8311,6 @@
    "phase": "pregnancy",
    "phaseConf": 1.0,
    "scope": 0.97
-  },
-  "509000000115": {
-   "ended": 0.03,
-   "hash": "39204b634a477a88",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.07
   },
   "509000000117": {
    "ended": 0.02,
@@ -8639,14 +8551,6 @@
    "phase": "birthReport",
    "phaseConf": 0.48,
    "scope": 0.99
-  },
-  "515000000132": {
-   "ended": 0.01,
-   "hash": "d9681df1380b2911",
-   "personal": 0.6,
-   "phase": "afterBirth",
-   "phaseConf": 0.61,
-   "scope": 0.1
   },
   "515000000138": {
    "ended": 0.02,
@@ -9264,14 +9168,6 @@
    "phaseConf": 0.92,
    "scope": 0.98
   },
-  "534000000125": {
-   "ended": 0.02,
-   "hash": "f15e926d33d7a236",
-   "personal": 0.93,
-   "phase": "afterBirth",
-   "phaseConf": 0.95,
-   "scope": 0.06
-  },
   "534000000131": {
    "ended": 0.02,
    "hash": "97048d157baf4537",
@@ -9583,14 +9479,6 @@
    "phase": "pregnancy",
    "phaseConf": 1.0,
    "scope": 0.98
-  },
-  "538000000112": {
-   "ended": 0.02,
-   "hash": "ffa9abf18b5233aa",
-   "personal": 0.91,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.11
   },
   "538000000113": {
    "ended": 0.02,
@@ -10504,14 +10392,6 @@
    "phaseConf": 1.0,
    "scope": 0.96
   },
-  "611000000116": {
-   "ended": 0.02,
-   "hash": "b2a4d04c671ab95e",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.08
-  },
   "611000000123": {
    "ended": 0.02,
    "hash": "d04ab7e95206c14d",
@@ -10703,14 +10583,6 @@
    "phase": "preconception",
    "phaseConf": 1.0,
    "scope": 0.96
-  },
-  "626000000136": {
-   "ended": 0.03,
-   "hash": "48f337da7f85b009",
-   "personal": 0.89,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.09
   },
   "626000000144": {
    "ended": 0.04,
@@ -11432,14 +11304,6 @@
    "phaseConf": 0.84,
    "scope": 0.98
   },
-  "631000000721": {
-   "ended": 0.09,
-   "hash": "b20213fd67a17836",
-   "personal": 0.99,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.06
-  },
   "631000000723": {
    "ended": 0.02,
    "hash": "c15d0c1ed33d3c17",
@@ -11487,14 +11351,6 @@
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.14
-  },
-  "631000000733": {
-   "ended": 0.03,
-   "hash": "58f81ad7a1588ca2",
-   "personal": 0.88,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.09
   },
   "631000000741": {
    "ended": 0.04,
@@ -11864,14 +11720,6 @@
    "phaseConf": 1.0,
    "scope": 0.62
   },
-  "646000000114": {
-   "ended": 0.93,
-   "hash": "68fb15c4fcd40271",
-   "personal": 0.89,
-   "phase": "afterBirth",
-   "phaseConf": 0.99,
-   "scope": 0.96
-  },
   "646000000115": {
    "ended": 0.02,
    "hash": "4815dd92a0de5961",
@@ -11887,14 +11735,6 @@
    "phase": "preconception",
    "phaseConf": 1.0,
    "scope": 0.91
-  },
-  "646000000118": {
-   "ended": 0.93,
-   "hash": "37ff3faf4712ff20",
-   "personal": 0.98,
-   "phase": "afterBirth",
-   "phaseConf": 0.99,
-   "scope": 0.85
   },
   "646000000125": {
    "ended": 0.02,
@@ -13040,14 +12880,6 @@
    "phaseConf": 1.0,
    "scope": 0.55
   },
-  "bokjiro:WLF00000505": {
-   "ended": 0.02,
-   "hash": "0c036b4257300531",
-   "personal": 0.05,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.19
-  },
   "bokjiro:WLF00000511": {
    "ended": 0.03,
    "hash": "b1cf302554d683bd",
@@ -13230,14 +13062,6 @@
    "personal": 0.74,
    "phase": "afterBirth",
    "phaseConf": 1.0,
-   "scope": 0.97
-  },
-  "bokjiro:WLF00000955": {
-   "ended": 0.03,
-   "hash": "51945333f58a76d2",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 0.93,
    "scope": 0.97
   },
   "bokjiro:WLF00000959": {
@@ -13423,14 +13247,6 @@
    "phase": "pregnancy",
    "phaseConf": 0.68,
    "scope": 0.98
-  },
-  "bokjiro:WLF00001438": {
-   "ended": 0.03,
-   "hash": "6899c46411d194c0",
-   "personal": 0.07,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.97
   },
   "bokjiro:WLF00001453": {
    "ended": 0.02,
@@ -13656,14 +13472,6 @@
    "phaseConf": 0.43,
    "scope": 0.98
   },
-  "bokjiro:WLF00001855": {
-   "ended": 0.02,
-   "hash": "d42445ed256e1a3e",
-   "personal": 0.08,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.96
-  },
   "bokjiro:WLF00001866": {
    "ended": 0.03,
    "hash": "d68aaf172e503196",
@@ -13888,14 +13696,6 @@
    "phaseConf": 1.0,
    "scope": 0.96
   },
-  "bokjiro:WLF00002178": {
-   "ended": 0.41,
-   "hash": "11d04a19473c3208",
-   "personal": 0.98,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.94
-  },
   "bokjiro:WLF00002221": {
    "ended": 0.03,
    "hash": "8e7f99d44186b136",
@@ -13927,14 +13727,6 @@
    "phase": "birthReport",
    "phaseConf": 0.99,
    "scope": 0.97
-  },
-  "bokjiro:WLF00002244": {
-   "ended": 0.02,
-   "hash": "240604125d87945f",
-   "personal": 0.93,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.03
   },
   "bokjiro:WLF00002318": {
    "ended": 0.03,
@@ -14408,14 +14200,6 @@
    "phaseConf": 1.0,
    "scope": 0.97
   },
-  "bokjiro:WLF00003360": {
-   "ended": 0.03,
-   "hash": "cba0ccd8c2030c1b",
-   "personal": 0.97,
-   "phase": "preconception",
-   "phaseConf": 1.0,
-   "scope": 0.97
-  },
   "bokjiro:WLF00003363": {
    "ended": 0.02,
    "hash": "5ec1b378e01dd7de",
@@ -14504,14 +14288,6 @@
    "phaseConf": 1.0,
    "scope": 0.94
   },
-  "bokjiro:WLF00003517": {
-   "ended": 0.04,
-   "hash": "6942199a4d0e273f",
-   "personal": 0.89,
-   "phase": "afterBirth",
-   "phaseConf": 0.77,
-   "scope": 0.1
-  },
   "bokjiro:WLF00003546": {
    "ended": 0.02,
    "hash": "83d45625e948f075",
@@ -14592,14 +14368,6 @@
    "phaseConf": 0.31,
    "scope": 0.98
   },
-  "bokjiro:WLF00003676": {
-   "ended": 0.03,
-   "hash": "a56be1620b8fd538",
-   "personal": 0.9,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.06
-  },
   "bokjiro:WLF00003731": {
    "ended": 0.04,
    "hash": "b3637ae045a9aa7e",
@@ -14679,14 +14447,6 @@
    "phase": "afterBirth",
    "phaseConf": 0.99,
    "scope": 0.97
-  },
-  "bokjiro:WLF00003854": {
-   "ended": 0.03,
-   "hash": "9c7cee29ae371138",
-   "personal": 0.04,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.79
   },
   "bokjiro:WLF00003857": {
    "ended": 0.03,
@@ -14784,14 +14544,6 @@
    "phaseConf": 0.99,
    "scope": 0.75
   },
-  "bokjiro:WLF00003968": {
-   "ended": 0.03,
-   "hash": "73ad1d042e50a380",
-   "personal": 0.99,
-   "phase": "birthReport",
-   "phaseConf": 1.0,
-   "scope": 0.96
-  },
   "bokjiro:WLF00003981": {
    "ended": 0.03,
    "hash": "cc8ac58ab39930b2",
@@ -14831,14 +14583,6 @@
    "phase": "birthReport",
    "phaseConf": 0.8,
    "scope": 0.97
-  },
-  "bokjiro:WLF00004040": {
-   "ended": 0.03,
-   "hash": "98da0632964a730e",
-   "personal": 0.94,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.05
   },
   "bokjiro:WLF00004045": {
    "ended": 0.02,
@@ -15087,22 +14831,6 @@
    "phase": "preconception",
    "phaseConf": 0.99,
    "scope": 0.97
-  },
-  "bokjiro:WLF00004574": {
-   "ended": 0.03,
-   "hash": "88354270cec909f7",
-   "personal": 0.04,
-   "phase": "afterBirth",
-   "phaseConf": 0.97,
-   "scope": 0.52
-  },
-  "bokjiro:WLF00004575": {
-   "ended": 0.02,
-   "hash": "0c87ca24adc07e75",
-   "personal": 0.09,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.9
   },
   "bokjiro:WLF00004576": {
    "ended": 0.04,
@@ -15648,22 +15376,6 @@
    "phaseConf": 1.0,
    "scope": 0.97
   },
-  "bokjiro:WLF00005178": {
-   "ended": 0.04,
-   "hash": "a4a3047b2dfd9d98",
-   "personal": 0.93,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.11
-  },
-  "bokjiro:WLF00005183": {
-   "ended": 0.03,
-   "hash": "70e8e9e96674e46d",
-   "personal": 0.99,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.06
-  },
   "bokjiro:WLF00005186": {
    "ended": 0.03,
    "hash": "f365049a0e333485",
@@ -15928,14 +15640,6 @@
    "phaseConf": 1.0,
    "scope": 0.88
   },
-  "bokjiro:WLF00005358": {
-   "ended": 0.03,
-   "hash": "d52d24d1a4035ddb",
-   "personal": 0.82,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.07
-  },
   "bokjiro:WLF00005365": {
    "ended": 0.03,
    "hash": "9d01d13d34a27373",
@@ -15999,14 +15703,6 @@
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.71
-  },
-  "bokjiro:WLF00005430": {
-   "ended": 0.04,
-   "hash": "7268c9a0c29ac6d8",
-   "personal": 0.09,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.8
   },
   "bokjiro:WLF00005441": {
    "ended": 0.03,
@@ -16152,14 +15848,6 @@
    "phaseConf": 0.97,
    "scope": 0.99
   },
-  "bokjiro:WLF00005595": {
-   "ended": 0.03,
-   "hash": "1b18f1eb0907a19b",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.42
-  },
   "bokjiro:WLF00005606": {
    "ended": 0.02,
    "hash": "7d9a3a8d6b7f1897",
@@ -16287,14 +15975,6 @@
    "phase": "afterBirth",
    "phaseConf": 0.96,
    "scope": 0.97
-  },
-  "bokjiro:WLF00005678": {
-   "ended": 0.02,
-   "hash": "49b10644ffe4b7ab",
-   "personal": 0.09,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.94
   },
   "bokjiro:WLF00005681": {
    "ended": 0.12,
@@ -16816,14 +16496,6 @@
    "phaseConf": 1.0,
    "scope": 0.96
   },
-  "bokjiro:WLF00005963": {
-   "ended": 0.05,
-   "hash": "095961327339ec1d",
-   "personal": 0.99,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.03
-  },
   "bokjiro:WLF00005978": {
    "ended": 0.03,
    "hash": "228064e78cb5d0c3",
@@ -16936,14 +16608,6 @@
    "phaseConf": 0.69,
    "scope": 0.79
   },
-  "bokjiro:WLF00006027": {
-   "ended": 0.03,
-   "hash": "b73bad8fc4be0dda",
-   "personal": 0.29,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.09
-  },
   "bokjiro:WLF00006028": {
    "ended": 0.03,
    "hash": "6d0a5c04d801b237",
@@ -16991,14 +16655,6 @@
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.96
-  },
-  "bokjiro:WLF00006052": {
-   "ended": 0.03,
-   "hash": "008779b54f93d57d",
-   "personal": 0.08,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.97
   },
   "bokjiro:WLF00006063": {
    "ended": 0.03,
@@ -17096,14 +16752,6 @@
    "phaseConf": 1.0,
    "scope": 0.9
   },
-  "bokjiro:WLF00006142": {
-   "ended": 0.03,
-   "hash": "6a327bf949e428f2",
-   "personal": 0.03,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.94
-  },
   "bokjiro:WLF00006143": {
    "ended": 0.03,
    "hash": "06d7a72280c97edd",
@@ -17152,14 +16800,6 @@
    "phaseConf": 1.0,
    "scope": 0.78
   },
-  "bokjiro:WLF00006230": {
-   "ended": 0.03,
-   "hash": "5d697789f3155398",
-   "personal": 0.96,
-   "phase": "afterBirth",
-   "phaseConf": 0.95,
-   "scope": 0.09
-  },
   "bokjiro:WLF00006231": {
    "ended": 0.03,
    "hash": "02d5798636ebc033",
@@ -17167,22 +16807,6 @@
    "phase": "afterBirth",
    "phaseConf": 0.96,
    "scope": 0.2
-  },
-  "bokjiro:WLF00006232": {
-   "ended": 0.03,
-   "hash": "79009fde3ab260f5",
-   "personal": 0.48,
-   "phase": "afterBirth",
-   "phaseConf": 0.92,
-   "scope": 0.08
-  },
-  "bokjiro:WLF00006281": {
-   "ended": 0.03,
-   "hash": "8af3a48b6b2ad6f6",
-   "personal": 0.97,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.11
   },
   "bokjiro:WLF00006320": {
    "ended": 0.04,
@@ -17368,14 +16992,6 @@
    "phaseConf": 1.0,
    "scope": 0.95
   },
-  "bokjiro:WLF00006465": {
-   "ended": 0.03,
-   "hash": "0504fe4c87f3603f",
-   "personal": 0.99,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.06
-  },
   "bokjiro:WLF00006468": {
    "ended": 0.04,
    "hash": "5676b1e172058fac",
@@ -17388,14 +17004,6 @@
    "ended": 0.02,
    "hash": "6ab6ead82c89a0ec",
    "personal": 0.71,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.95
-  },
-  "bokjiro:WLF00006474": {
-   "ended": 0.15,
-   "hash": "d43b71071dbf3ed2",
-   "personal": 0.98,
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.95
@@ -17832,22 +17440,6 @@
    "phaseConf": 1.0,
    "scope": 0.95
   },
-  "bokjiro:WLF00006786": {
-   "ended": 0.04,
-   "hash": "d381dcae54e845dd",
-   "personal": 0.97,
-   "phase": "pregnancy",
-   "phaseConf": 1.0,
-   "scope": 0.98
-  },
-  "bokjiro:WLF00006789": {
-   "ended": 0.03,
-   "hash": "d1a7753cb648aace",
-   "personal": 0.99,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.03
-  },
   "bokjiro:WLF00006793": {
    "ended": 0.03,
    "hash": "acc5418c0ec12bd7",
@@ -18096,14 +17688,6 @@
    "phaseConf": 1.0,
    "scope": 0.84
   },
-  "seoul:578e0cffbdc4": {
-   "ended": 0.15,
-   "hash": "1cbee18d22808aa9",
-   "personal": 0.92,
-   "phase": "pregnancy",
-   "phaseConf": 0.88,
-   "scope": 0.94
-  },
   "seoul:5b660db6ace5": {
    "ended": 0.02,
    "hash": "3f142c9391ff902f",
@@ -18231,14 +17815,6 @@
    "phase": "afterBirth",
    "phaseConf": 1.0,
    "scope": 0.97
-  },
-  "seoul:94bf68430a3e": {
-   "ended": 0.03,
-   "hash": "382417226be20121",
-   "personal": 0.97,
-   "phase": "pregnancy",
-   "phaseConf": 0.96,
-   "scope": 0.98
   },
   "seoul:97375487b492": {
    "ended": 0.02,
@@ -18424,14 +18000,6 @@
    "phaseConf": 1.0,
    "scope": 0.25
   },
-  "seoul:e0f9b329a5e2": {
-   "ended": 0.02,
-   "hash": "659ba4d2aca19d97",
-   "personal": 0.68,
-   "phase": "afterBirth",
-   "phaseConf": 1.0,
-   "scope": 0.07
-  },
   "seoul:e22895db6608": {
    "ended": 0.02,
    "hash": "3cf69c23da21b755",
@@ -18506,10 +18074,6 @@
   }
  },
  "pairs": {
-  "300000000108|bokjiro:WLF00000955": {
-   "hash": "c3b67434e7ae768c",
-   "same": 0.93
-  },
   "304000000105|bokjiro:WLF00002664": {
    "hash": "516f44e307e61a37",
    "same": 0.05
@@ -18546,14 +18110,6 @@
    "hash": "ca4177bb90226f23",
    "same": 0.35
   },
-  "329000000106|bokjiro:WLF00005235": {
-   "hash": "7501373a514e5b52",
-   "same": 0.02
-  },
-  "330000000132|bokjiro:WLF00006474": {
-   "hash": "63352ddc1fc56fc9",
-   "same": 0.96
-  },
   "331000000115|bokjiro:WLF00002621": {
    "hash": "8561656bea82e2fa",
    "same": 0.04
@@ -18565,10 +18121,6 @@
   "339000000102|bokjiro:WLF00001057": {
    "hash": "d05229424b7a1e4d",
    "same": 0.86
-  },
-  "345000000108|bokjiro:WLF00002178": {
-   "hash": "a59afd2dc0b85f4c",
-   "same": 0.94
   },
   "357000000108|bokjiro:WLF00001453": {
    "hash": "d61dd9587f46da70",
@@ -18589,10 +18141,6 @@
   "361000000108|bokjiro:WLF00001615": {
    "hash": "d513a8852a5ede9e",
    "same": 0.16
-  },
-  "369000000103|bokjiro:WLF00003968": {
-   "hash": "136d867be244e1a1",
-   "same": 0.06
   },
   "373000000135|bokjiro:WLF00006440": {
    "hash": "3c791ad8d4421368",
@@ -18722,17 +18270,9 @@
    "hash": "ffe6c8aac665d4a7",
    "same": 0.29
   },
-  "507000000750|bokjiro:WLF00000499": {
-   "hash": "8066c83604bcf9ce",
-   "same": 0.59
-  },
   "508000000666|bokjiro:WLF00000532": {
    "hash": "a85bc12ec267ec49",
    "same": 0.75
-  },
-  "509000000138|bokjiro:WLF00002244": {
-   "hash": "53a47d7c5a784ae8",
-   "same": 0.01
   },
   "511000000116|bokjiro:WLF00004570": {
    "hash": "1de6309961c654de",
@@ -18782,10 +18322,6 @@
    "hash": "3cdd91786cbd8aa6",
    "same": 0.01
   },
-  "554000000131|bokjiro:WLF00006786": {
-   "hash": "5291e951f9b462cb",
-   "same": 0.92
-  },
   "558000000309|bokjiro:WLF00002378": {
    "hash": "36893d39b17ef193",
    "same": 0.74
@@ -18810,10 +18346,6 @@
    "hash": "952816de00a89774",
    "same": 0.83
   },
-  "611000000116|seoul:efcdedd2857c": {
-   "hash": "0098ca2ba8b291de",
-   "same": 0.02
-  },
   "611000000123|bokjiro:WLF00006326": {
    "hash": "0ece5a76e0100103",
    "same": 0.12
@@ -18833,10 +18365,6 @@
   "611000000153|seoul:3300575638ee": {
    "hash": "3683575744351c85",
    "same": 0.02
-  },
-  "611000000155|seoul:578e0cffbdc4": {
-   "hash": "4975bb4fa4b44066",
-   "same": 0.97
   },
   "611000000159|bokjiro:WLF00006697": {
    "hash": "00a2c096b9ecdcef",
@@ -18885,10 +18413,6 @@
   "626000000154|bokjiro:WLF00002743": {
    "hash": "b1ce2c02475d6e08",
    "same": 0.08
-  },
-  "626000000651|bokjiro:WLF00005595": {
-   "hash": "9022f82d4b7498da",
-   "same": 0.95
   },
   "628000000110|bokjiro:WLF00005335": {
    "hash": "ea26ba4f6d1d34ea",
@@ -18958,10 +18482,6 @@
    "hash": "edc9971be7f448ea",
    "same": 0.26
   },
-  "631000000119|bokjiro:WLF00003968": {
-   "hash": "843d2fa48a870515",
-   "same": 0.92
-  },
   "631000000139|bokjiro:WLF00006440": {
    "hash": "ce1cc18eaf520739",
    "same": 0.31
@@ -19026,22 +18546,6 @@
    "hash": "5bd4171a7142d14d",
    "same": 0.7
   },
-  "646000000114|bokjiro:WLF00000229": {
-   "hash": "2f1bf92f1c44ed82",
-   "same": 0.14
-  },
-  "646000000114|bokjiro:WLF00003508": {
-   "hash": "3315cb21c60f6908",
-   "same": 0.19
-  },
-  "646000000114|bokjiro:WLF00003608": {
-   "hash": "40f2933b71e25746",
-   "same": 0.1
-  },
-  "646000000114|bokjiro:WLF00003838": {
-   "hash": "dfeffbca69a41e4b",
-   "same": 0.25
-  },
   "646000000115|bokjiro:WLF00004258": {
    "hash": "aae3d7e39e1f7d50",
    "same": 0.6
@@ -19081,10 +18585,6 @@
   "647000000193|bokjiro:WLF00004349": {
    "hash": "f3ee924c4ba86d33",
    "same": 0.57
-  },
-  "648000001071|bokjiro:WLF00003360": {
-   "hash": "8ab95bf622e1efce",
-   "same": 0.94
   },
   "648000001077|bokjiro:WLF00003133": {
    "hash": "cdee6e3a9f36319e",
@@ -19142,10 +18642,6 @@
    "hash": "666e2b607915324c",
    "same": 0.04
   },
-  "bokjiro:WLF00000229|bokjiro:WLF00003517": {
-   "hash": "2f51b5ce55bdd798",
-   "same": 0.03
-  },
   "bokjiro:WLF00000256|bokjiro:WLF00006598": {
    "hash": "0b62f2a35598b53d",
    "same": 0.02
@@ -19190,10 +18686,6 @@
    "hash": "136d95511a115ac2",
    "same": 0.25
   },
-  "bokjiro:WLF00004574|bokjiro:WLF00004575": {
-   "hash": "e33b2d0440c93d2c",
-   "same": 0.03
-  },
   "bokjiro:WLF00004919|bokjiro:WLF00006380": {
    "hash": "99b02d86712118c5",
    "same": 0.02
@@ -19218,10 +18710,6 @@
    "hash": "4ac9fb066bb197c0",
    "same": 0.34
   },
-  "bokjiro:WLF00005678|bokjiro:WLF00006733": {
-   "hash": "c430bff4afba7917",
-   "same": 0.02
-  },
   "bokjiro:WLF00005705|bokjiro:WLF00005820": {
    "hash": "a6abc2a9f0ead548",
    "same": 0.02
@@ -19241,10 +18729,6 @@
   "bokjiro:WLF00006415|bokjiro:WLF00006827": {
    "hash": "59707d93684772ab",
    "same": 0.01
-  },
-  "bokjiro:WLF00006465|bokjiro:WLF00006573": {
-   "hash": "2a0c79a4a0ed36c2",
-   "same": 0.03
   },
   "bokjiro:WLF00006620|seoul:c781405f1d86": {
    "hash": "3749e52afef43c97",
@@ -19269,10 +18753,6 @@
   "seoul:18ce54895c6d|seoul:705ab8fe9498": {
    "hash": "2c0ef9fb2ed848d0",
    "same": 0.02
-  },
-  "seoul:18ce54895c6d|seoul:94bf68430a3e": {
-   "hash": "4403afb2c4d009fe",
-   "same": 0.01
   },
   "seoul:18ce54895c6d|seoul:98dbc2077a8c": {
    "hash": "c9e1253be37f9da1",
@@ -19314,10 +18794,6 @@
    "hash": "e0d766a00d83bd62",
    "same": 0.02
   },
-  "seoul:36c01d3de33b|seoul:94bf68430a3e": {
-   "hash": "c8f2402d767df2da",
-   "same": 0.96
-  },
   "seoul:36c01d3de33b|seoul:f9cac2b0d634": {
    "hash": "0a4fe3780e81b73e",
    "same": 0.03
@@ -19330,10 +18806,6 @@
    "hash": "696e322edaee4e32",
    "same": 0.1
   },
-  "seoul:5b660db6ace5|seoul:94bf68430a3e": {
-   "hash": "ecc75e8b040fde3c",
-   "same": 0.01
-  },
   "seoul:5b660db6ace5|seoul:b05b24534b6c": {
    "hash": "8042ff6c2eff0d78",
    "same": 0.02
@@ -19342,17 +18814,9 @@
    "hash": "683eea3df484dff7",
    "same": 0.02
   },
-  "seoul:6a40bded6bb8|seoul:94bf68430a3e": {
-   "hash": "c7f2e557ede96363",
-   "same": 0.04
-  },
   "seoul:705ab8fe9498|seoul:b63c7ff8b4bf": {
    "hash": "7533dcc3c59f0ecd",
    "same": 0.29
-  },
-  "seoul:705ab8fe9498|seoul:e0f9b329a5e2": {
-   "hash": "faa1c0acd248d3ee",
-   "same": 0.33
   },
   "seoul:705ab8fe9498|seoul:e22895db6608": {
    "hash": "e598afde67ba4659",
@@ -19361,10 +18825,6 @@
   "seoul:7dbf361bc1ac|seoul:c796da95558d": {
    "hash": "8b5158be673ae48c",
    "same": 0.35
-  },
-  "seoul:82903d0a8681|seoul:e0f9b329a5e2": {
-   "hash": "1f97c7001e7297fc",
-   "same": 0.76
   },
   "seoul:8366ce02a534|seoul:c796da95558d": {
    "hash": "5e1249ad53bc6c85",
@@ -19390,14 +18850,6 @@
    "hash": "1d56093ee3b2edac",
    "same": 0.03
   },
-  "seoul:94bf68430a3e|seoul:b05b24534b6c": {
-   "hash": "c4cb5159c86c4533",
-   "same": 0.01
-  },
-  "seoul:94bf68430a3e|seoul:f9cac2b0d634": {
-   "hash": "d65b70bfcb20f686",
-   "same": 0.05
-  },
   "seoul:97375487b492|seoul:eebdc88f51e9": {
    "hash": "3c36fd75d673f0d4",
    "same": 0.03
@@ -19421,10 +18873,6 @@
   "seoul:b5b63d0d555d|seoul:e22895db6608": {
    "hash": "6b70e14ff7338176",
    "same": 0.01
-  },
-  "seoul:b63c7ff8b4bf|seoul:e0f9b329a5e2": {
-   "hash": "1702f0fa1fad4d0c",
-   "same": 0.26
   }
  }
 }
